@@ -42,6 +42,7 @@ claude  # запуск
 Skill — это папка с `SKILL.md`, описывающим узкую область знаний. Claude автоматически загружает skill, когда задача подходит под его описание.
 
 - **[setmpp/claude-code-skills](https://github.com/setmpp/claude-code-skills)** — коллекция готовых SKILL.md (api-design, code-review, debugging-async, refactor-large-file, testing-pyramid, writing-docs).
+- **[Linnex Contract Compare](https://github.com/zamb124/linnex-skills)** — сверяет пункт договора с решением из памяти проекта и приводит оба источника. Нужен доступ к Linnex MCP через OAuth.
 - [Anthropic Skills документация](https://docs.claude.com/en/docs/agents-and-tools/agent-skills) — официальная спека.
 
 ## Sub-agents
